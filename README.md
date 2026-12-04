@@ -21,14 +21,23 @@
 
 ---
 ## 👥 Equipe
-|Nome|Matrícula|Email|
-|----|---------|-----|
-|ANA LETICIA OLIVEIRA MESQUITA|570889|ana.mesquita@alu.ufc.br|
-|EDIVAR CRUZ CARVALHO FILHO|565857|edivarcruz@alu.ufc.br|
-|GUILHERME SOUSA BARBOSA|565684|guilhermesb@alu.ufc.br|
-|JOÃO GABRIEL COSTA LEANDRO|569466|joaogcl@alu.ufc.br|
-|PAULO SERGIO VIEIRA DE OLIVEIRA|566589|paulo.sergio@alu.ufc.br|
-|RANDSON DA SILVA ALVES|568002|randsonalves@alu.ufc.br|
+
+**Disciplina:** Programação para Dispositivos Móveis
+
+**Período:** 2026.2
+
+**Projeto:** AGIL
+
+**Equipe:** 4
+
+|Nome|Matrícula|Turma|Turno|GitHub|
+|----|---------|-----|-----|------|
+|ANA LETICIA OLIVEIRA MESQUITA|570889|T01A|Tarde|@naletici|
+|EDIVAR CRUZ CARVALHO FILHO|565857|T01A|Tarde|@EdivarCr|
+|GUILHERME SOUSA BARBOSA|565684|T01A|Tarde|@GuibasURL|
+|JOÃO GABRIEL COSTA LEANDRO|569466|T01A|Tarde|@JGCL24|
+|PAULO SERGIO VIEIRA DE OLIVEIRA|566589|T01A|Tarde|@Paulo-Sergio-Oliveira|
+|RANDSON DA SILVA ALVES|568002|T01A|Tarde|@Randson-Silva|
 
 
 ## 📁 Estrutura do Projeto
